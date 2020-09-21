@@ -12,7 +12,7 @@
 *  Model Implementation 
 *  Model Evaluation 
 
-3. Anything apart from mentioned above worth a note.
+3. Anything apart from the mentioned above worth a note.
 
 ## U- net Implementation on MRI data
 
@@ -20,4 +20,8 @@
 
 
 ## Research Paper Insights
-"dskjhgkj":https://github.com/amankalra172/anomaly-detection/wiki/page-2
+1. [Classification Based Anomaly Detection for General Data](https://github.com/amankalra172/anomaly-detection/wiki/Classification-Based-Anomaly-Detection-for-General-Data)
+
+2. [Unsupervised Anomaly Detection with Generative Adversarial Networks to Guide Marker Discovery](https://github.com/amankalra172/anomaly-detection/wiki/Unsupervised-Anomaly-Detection-with-Generative-Adversarial-Networks-to-Guide-Marker-Discovery)
+
+3. 
