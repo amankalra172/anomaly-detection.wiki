@@ -24,4 +24,10 @@
 
 2. [Unsupervised Anomaly Detection with Generative Adversarial Networks to Guide Marker Discovery](https://github.com/amankalra172/anomaly-detection/wiki/Unsupervised-Anomaly-Detection-with-Generative-Adversarial-Networks-to-Guide-Marker-Discovery)
 
-3. 
+3. [Attention Guided Anomaly Localization in Images](https://github.com/amankalra172/anomaly-detection/wiki/Attention-Guided-Anomaly-Localization-in-Images)
+
+4. [BIVA: A Very Deep Hierarchy of Latent Variables for Generative Modeling](https://github.com/amankalra172/anomaly-detection/wiki/BIVA:-A-Very-Deep-Hierarchy-of-Latent-Variables-for-Generative-Modeling)
+
+5. [Uninformed Students: Student-Teacher Anomaly Detection with Discriminative Latent Embeddings](https://github.com/amankalra172/anomaly-detection/wiki/Uninformed-Students:-Student-Teacher-Anomaly-Detection-with-Discriminative-Latent-Embeddings)
+
+6. 
