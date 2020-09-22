@@ -1,7 +1,7 @@
 link to the dataset: http://braintumorsegmentation.org/
 
 
-kaggle link to dataset (2017) : 
+kaggle link to dataset (2017) : https://www.kaggle.com/xxc025/unet-datasets
 
 Google Colab implementation: https://colab.research.google.com/drive/1Bygebxg8NSNiCASi4XJdPLM03fR6SF3M?usp=sharing
 
