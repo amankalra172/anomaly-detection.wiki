@@ -30,4 +30,4 @@
 
 5. [Uninformed Students: Student-Teacher Anomaly Detection with Discriminative Latent Embeddings](https://github.com/amankalra172/anomaly-detection/wiki/Uninformed-Students:-Student-Teacher-Anomaly-Detection-with-Discriminative-Latent-Embeddings)
 
-6. 
+6. [Discriminative Reconstruction Constrained Generative Adversarial Network for Hyperspectral Anomaly Detection](https://github.com/amankalra172/anomaly-detection/wiki/Discriminative-Reconstruction-Constrained-Generative-Adversarial-Network-for-Hyperspectral-Anomaly-Detection)
